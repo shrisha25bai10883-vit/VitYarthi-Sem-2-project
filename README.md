@@ -1,0 +1,2 @@
+The primary goal of this project was to develop a machine learning model capable of distinguishing between Spam , unsolicited or malicious content and OK , legitimate communication in text-based messages.
+In the modern digital world , the volume of communication is amazing . Without any automated filtering system , users would be facing junk mail which increases the risk of falling victim to phishing attacks and reducing overall productivity.
